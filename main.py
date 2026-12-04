@@ -453,7 +453,7 @@ def index(state: State) -> Page:
 
 @route
 def materials_page(state: State) -> Page:
-    page_content = build_navigation_bar() + [Header("My Materials", 2)]
+    page_content = build_navigation_bar(state) + [Header("My Materials", 2)]
     if state.status_message:
         page_content += [state.status_message, HorizontalRule()]
         state.status_message = ""
@@ -528,7 +528,7 @@ def clear_all_cards(state: State) -> Page:
 
 @route
 def study_plan_page(state: State) -> Page:
-    page_content = build_navigation_bar() + [Header("Game Arcade", 2)]
+    page_content = build_navigation_bar(state) + [Header("Game Arcade", 2)]
     if not state.flashcards:
         page_content += ["You need some flashcards first.",
                          Button("Go to Materials", materials_page)]
