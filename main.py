@@ -57,7 +57,7 @@ add_website_css("button", "background: #ffcd1f; color: #282e3e; border: none; bo
                           "margin: 4px; transition: transform 0.1s;")
 add_website_css("button:hover", "transform: translateY(-2px); background: #ffdb5c; box-shadow: 0 6px 0 rgba(0,0,0,0.2);")
 add_website_css("button:active", "transform: translateY(2px); box-shadow: 0 1px 0 rgba(0,0,0,0.2);")
-add_website_css("input, select", "border-radius: 8px; border: 2px solid #d9dde8; padding: 8px; margin: 4px;""
+add_website_css("input, select", "border-radius: 8px; border: 2px solid #d9dde8; padding: 8px; margin: 4px;"
                                  "font-size: 1.05rem; color: #282e3e; background: white;")
 
 
