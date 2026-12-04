@@ -288,7 +288,7 @@ def build_stats_bar(state: State) -> Div:
         style_text_align="center",
     )
 
-def build_navigation_bar() -> list:
+def build_navigation_bar(state:State) -> list:
     return [Button("Home", index),
             Button("Materials", materials_page),
             Button("Study", study_plan_page),
